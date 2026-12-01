@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1,
+    "number": 1,
+    "name": "广东卫视",
+    "group": "广东",
+    "logo": "https://live.fanmingming.com/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png",
+    "url": "https://www.gdtv.cn/tvChannelDetail/43",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 2,
+    "number": 2,
+    "name": "广东珠江",
+    "group": "广东",
+    "logo": "https://live.fanmingming.com/tv/%E5%B9%BF%E4%B8%9C%E7%8F%A0%E6%B1%9F.png",
+    "url": "https://www.gdtv.cn/tvChannelDetail/44",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 3,
+    "number": 3,
+    "name": "广东新闻",
+    "group": "广东",
+    "logo": "https://live.fanmingming.com/tv/%E5%B9%BF%E4%B8%9C%E6%96%B0%E9%97%BB.png",
+    "url": "https://www.gdtv.cn/tvChannelDetail/45",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 4,
+    "number": 4,
+    "name": "广东民生",
+    "group": "广东",
+    "logo": "https://live.fanmingming.com/tv/%E5%B9%BF%E4%B8%9C%E6%B0%91%E7%94%9F.png",
+    "url": "https://www.gdtv.cn/tvChannelDetail/48",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 5,
+    "number": 5,
+    "name": "广东台经典剧",
+    "group": "广东",
+    "logo": "https://live.fanmingming.com/tv/%E5%B9%BF%E4%B8%9C%E5%8F%B0%E7%BB%8F%E5%85%B8%E5%89%A7.png",
+    "url": "https://www.gdtv.cn/tvChannelDetail/100",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 6,
+    "number": 6,
+    "name": "大湾区卫视",
+    "group": "广东",
+    "logo": "https://live.fanmingming.com/tv/%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8D%AB%E8%A7%86.png",
+    "url": "https://www.gdtv.cn/tvChannelDetail/51",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 7,
+    "number": 7,
+    "name": "大湾区卫视（海外版）",
+    "group": "广东",
+    "logo": "https://live.fanmingming.com/tv/%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8D%AB%E8%A7%86%E6%B5%B7%E5%A4%96%E7%89%88.png",
+    "url": "https://www.gdtv.cn/tvChannelDetail/46",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 8,
+    "number": 8,
+    "name": "GRTN生活",
+    "group": "广东",
+    "logo": "https://live.fanmingming.com/tv/GRTN%E7%94%9F%E6%B4%BB.png",
+    "url": "https://www.gdtv.cn/tvChannelDetail/102",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 9,
+    "number": 9,
+    "name": "4K超高清",
+    "group": "广东",
+    "logo": "https://live.fanmingming.com/tv/4K%E8%B6%85%E9%AB%98%E6%B8%85.png",
+    "url": "https://www.gdtv.cn/tvChannelDetail/16",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 10,
+    "number": 10,
+    "name": "岭南戏曲",
+    "group": "广东",
+    "logo": "https://live.fanmingming.com/tv/%E5%B2%AD%E5%8D%97%E6%88%8F%E6%9B%B2.png",
+    "url": "https://www.gdtv.cn/tvChannelDetail/15",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 11,
+    "number": 11,
+    "name": "广东移动",
+    "group": "广东",
+    "logo": "https://live.fanmingming.com/tv/%E5%B9%BF%E4%B8%9C%E7%A7%BB%E5%8A%A8.png",
+    "url": "https://www.gdtv.cn/tvChannelDetail/74",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 12,
+    "number": 12,
+    "name": "广东少儿",
+    "group": "广东",
+    "logo": "https://live.fanmingming.com/tv/%E5%B9%BF%E4%B8%9C%E5%B0%91%E5%84%BF.png",
+    "url": "https://www.gdtv.cn/tvChannelDetail/54",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 13,
+    "number": 13,
+    "name": "嘉佳卡通",
+    "group": "广东",
+    "logo": "https://live.fanmingming.com/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png",
+    "url": "https://www.gdtv.cn/tvChannelDetail/66",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 14,
+    "number": 14,
+    "name": "广东体育",
+    "group": "广东",
+    "logo": "https://live.fanmingming.com/tv/%E5%B9%BF%E4%B8%9C%E4%BD%93%E8%82%B2.png",
+    "url": "https://www.gdtv.cn/tvChannelDetail/47",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 15,
+    "number": 15,
+    "name": "广东影视",
+    "group": "广东",
+    "logo": "https://live.fanmingming.com/tv/%E5%B9%BF%E4%B8%9C%E5%BD%B1%E8%A7%86.png",
+    "url": "https://www.gdtv.cn/tvChannelDetail/53",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 16,
+    "number": 21,
+    "name": "CCTV-1 综合",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV1.png",
+    "url": "https://tv.cctv.com/live/cctv1/?spm=C28340.PALq7Iyxwdh3.ExidtyEJcS5K.1",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 17,
+    "number": 22,
+    "name": "CCTV-2 财经",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV2.png",
+    "url": "https://tv.cctv.com/live/cctv2/?spm=C28340.PoakR0uYBKgp.ExidtyEJcS5K.13",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 18,
+    "number": 23,
+    "name": "CCTV-3 综艺",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV3.png",
+    "url": "https://tv.cctv.com/live/cctv3/?spm=C28340.PotG4tICJnBr.ExidtyEJcS5K.14",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 19,
+    "number": 24,
+    "name": "CCTV-4 中文国际（亚）",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV4.png",
+    "url": "https://tv.cctv.com/live/cctv4/?spm=C28340.PKIUk5AmVMT8.ExidtyEJcS5K.15",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 20,
+    "number": 25,
+    "name": "CCTV-5 体育",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV5.png",
+    "url": "https://tv.cctv.com/live/cctv5/?spm=C28340.PUdOXeMUrKth.ExidtyEJcS5K.16",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 21,
+    "number": 26,
+    "name": "CCTV-6 电影",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV6.png",
+    "url": "https://tv.cctv.com/live/cctv6/?spm=C28340.PNR96hKp8fYJ.ExidtyEJcS5K.18",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 22,
+    "number": 27,
+    "name": "CCTV-7 国防军事",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV7.png",
+    "url": "https://tv.cctv.com/live/cctv7/?spm=C28340.PTEkg7XmjUgN.ExidtyEJcS5K.19",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 23,
+    "number": 28,
+    "name": "CCTV-8 电视剧",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV8.png",
+    "url": "https://tv.cctv.com/live/cctv8/?spm=C28340.PkZipr7VceJI.ExidtyEJcS5K.20",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 24,
+    "number": 29,
+    "name": "CCTV-9 纪录",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV9.png",
+    "url": "https://tv.cctv.com/live/cctvjilu/?spm=C28340.PQEMFbwOfB3S.ExidtyEJcS5K.21",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 25,
+    "number": 30,
+    "name": "CCTV-10 科教",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV10.png",
+    "url": "https://tv.cctv.com/live/cctv10/?spm=C28340.PpiaYs0TLjHK.ExidtyEJcS5K.22",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 26,
+    "number": 31,
+    "name": "CCTV-11 戏曲",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV11.png",
+    "url": "https://tv.cctv.com/live/cctv11/?spm=C28340.PMvpCBX0AtTu.ExidtyEJcS5K.23",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 27,
+    "number": 32,
+    "name": "CCTV-12 社会与法",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV12.png",
+    "url": "https://tv.cctv.com/live/cctv12/?spm=C28340.PrG0h7df8V0a.ExidtyEJcS5K.24",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 28,
+    "number": 33,
+    "name": "CCTV-13 新闻",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV13.png",
+    "url": "https://tv.cctv.com/live/cctv13/?spm=C28340.Pi47lDigOTVF.ExidtyEJcS5K.25",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 29,
+    "number": 34,
+    "name": "CCTV-14 少儿",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV14.png",
+    "url": "https://tv.cctv.com/live/cctvchild/?spm=C28340.POZbQEOQYmoL.ExidtyEJcS5K.26",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 30,
+    "number": 35,
+    "name": "CCTV-15 音乐",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV15.png",
+    "url": "https://tv.cctv.com/live/cctv15/?spm=C28340.PlzJnpThRAqb.ExidtyEJcS5K.27",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 31,
+    "number": 36,
+    "name": "CCTV-16 奥林匹克",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV16.png",
+    "url": "https://tv.cctv.com/live/cctv16/?spm=C28340.PQ1NrVkX5nqY.ExidtyEJcS5K.28",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 32,
+    "number": 37,
+    "name": "CCTV-17 农业农村",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV17.png",
+    "url": "https://tv.cctv.com/live/cctv17/?spm=C28340.PKJ5WKItuH8E.ExidtyEJcS5K.29",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 33,
+    "number": 41,
+    "name": "CCTV-5+ 体育赛事",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV5plus.png",
+    "url": "https://tv.cctv.com/live/cctv5plus/?spm=C28340.P8YyNiekrjS1.ExidtyEJcS5K.17",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 34,
+    "number": 42,
+    "name": "CCTV-4 中文国际（欧）",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV4.png",
+    "url": "https://tv.cctv.com/live/cctveurope/index.shtml?spm=C28340.Pu9puX3MPgG4.ExidtyEJcS5K.30",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 35,
+    "number": 43,
+    "name": "CCTV-4 中文国际（美）",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV4.png",
+    "url": "https://tv.cctv.com/live/cctvamerica/?spm=C28340.PR1Y0pj2YGeB.ExidtyEJcS5K.31",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 36,
+    "number": 99,
+    "name": "CCTV 测试",
+    "group": "央视",
+    "logo": "https://live.fanmingming.com/tv/CCTV4.png",
+    "url": "https://tv.cctv.com/live/cctveurope/index.shtml?spm=C28340.Pu9puX3MPgG4.ExidtyEJcS5K.30",
+    "type": 2,
+    "available": false
+  },
+  {
+    "id": 37,
+    "number": 51,
+    "name": "广西卫视",
+    "group": "其他",
+    "logo": "https://live.fanmingming.com/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png",
+    "url": "https://tv.gxtv.cn/channel/channelivePlay_e7a7ab7df9fe11e88bcfe41f13b60c62.html",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 38,
+    "number": 52,
+    "name": "贵州卫视",
+    "group": "其他",
+    "logo": "https://live.fanmingming.com/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png",
+    "url": "https://www.gzstv.com/tv/ch01",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 39,
+    "number": 53,
+    "name": "海南新闻",
+    "group": "其他",
+    "logo": "https://live.fanmingming.com/tv/%E6%B5%B7%E5%8D%97%E6%96%B0%E9%97%BB.png",
+    "url": "https://www.hnntv.cn/live.html?playType=livePlay&channelId=3&referPage=home",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 40,
+    "number": 54,
+    "name": "湖南都市",
+    "group": "其他",
+    "logo": "https://live.fanmingming.com/tv/%E6%B9%96%E5%8D%97%E9%83%BD%E5%B8%82.png",
+    "url": "http://www.mgtv.com/live/?_source_=C",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 41,
+    "number": 55,
+    "name": "江苏卫视",
+    "group": "其他",
+    "logo": "https://live.fanmingming.com/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png",
+    "url": "https://live.jstv.com/",
+    "type": 2,
+    "available": true
+  },
+  {
+    "id": 42,
+    "number": 56,
+    "name": "浙江卫视",
+    "group": "其他",
+    "logo": "https://live.fanmingming.com/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",
+    "url": "https://www.cztv.com/liveTV/",
+    "type": 2,
+    "available": true
+  }
+]
